@@ -63,7 +63,6 @@ Source data: [Namaa Finance Synthetic FinTech Lending Dataset](https://github.co
 
 ## Rights
 
-The third-party data are not included, and their rights are not transferred. The research code and results are supplied for review; the author will select any public reuse license before publication.
 The original Python source code is licensed under the MIT License.
 
 Original research figures, aggregate tables, and results are
