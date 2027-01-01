@@ -1,4 +1,5 @@
 # Loan Portfolio Optimization under Budget and Expected Credit Loss Constraints
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25871172.svg)](https://doi.org/10.5281/zenodo.25871172)
 
 A reproducible Operations Research study using mixed-integer linear programming (MILP) to select a portfolio of bank loans subject to a funding budget and an expected credit loss (ECL) cap.
 
