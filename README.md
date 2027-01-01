@@ -1,5 +1,5 @@
 # Loan Portfolio Optimization under Budget and Expected Credit Loss Constraints
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25871172.svg)](https://doi.org/10.5281/zenodo.25871172)
+[![DOI](https://zenodo.org/badge/github/1520673510.svg)](https://doi.org/10.5281/zenodo.25871171)
 
 A reproducible Operations Research study using mixed-integer linear programming (MILP) to select a portfolio of bank loans subject to a funding budget and an expected credit loss (ECL) cap.
 
@@ -60,17 +60,15 @@ The data are synthetic and retrospective. Only recorded approved loans with comp
 
 ## Data and code availability
 
-Source data: [Namaa Finance Synthetic FinTech Lending Dataset](https://github.com/Mohamedsul/namaa-finance-synthetic-dataset). The DOI for this research software and its aggregate reference results will be added after the release is archived. No DOI is assigned yet.
+Source data: [Namaa Finance Synthetic FinTech Lending Dataset](https://github.com/Mohamedsul/namaa-finance-synthetic-dataset).
+
+The reproducibility package and aggregate research results have been archived in Zenodo as release `v1.0.0`.
+
+- Archived release DOI: [10.5281/zenodo.25871172](https://doi.org/10.5281/zenodo.25871172).
+- Repository DOI: [10.5281/zenodo.25871171](https://doi.org/10.5281/zenodo.25871171).
+- Source code: [GitHub repository](https://github.com/alizangoei83/loan-portfolio-milp).
 
 ## Rights
-
-The original Python source code is licensed under the MIT License.
-
-Original research figures, aggregate tables, and results are
-licensed under CC BY 4.0, to the extent that the author holds
-the relevant rights.
-
-https://creativecommons.org/licenses/by/4.0/
 
 The original Python source code is licensed under the MIT License.
 
