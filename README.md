@@ -64,3 +64,21 @@ Source data: [Namaa Finance Synthetic FinTech Lending Dataset](https://github.co
 ## Rights
 
 The third-party data are not included, and their rights are not transferred. The research code and results are supplied for review; the author will select any public reuse license before publication.
+The original Python source code is licensed under the MIT License.
+
+Original research figures, aggregate tables, and results are
+licensed under CC BY 4.0, to the extent that the author holds
+the relevant rights.
+
+https://creativecommons.org/licenses/by/4.0/
+
+The original Python source code is licensed under the MIT License.
+
+Original research figures, aggregate tables, and results are
+licensed under CC BY 4.0, to the extent that the author holds
+the relevant rights.
+
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party datasets remain subject to their respective terms
+and conditions.
