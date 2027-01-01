@@ -1,0 +1,38 @@
+{
+  "upstream_repository": "https://github.com/Mohamedsul/namaa-finance-synthetic-dataset",
+  "original_archive_sha256": "6516d09747e7628c71ee8fdd04df9fff295e982bd9f70cab844db7c0f572c936",
+  "csv_files": {
+    "acquisition.csv": {
+      "sha256": "ccb367341386542ec754e165b59e6f59818f08db6e1f38e3478de4f3d58ad6b3",
+      "size_bytes": 3266606
+    },
+    "applications.csv": {
+      "sha256": "b145d10d0226f698be4238c31beaa9f776570afbff3f62b5e0b23f38220ebdf5",
+      "size_bytes": 14232104
+    },
+    "collections.csv": {
+      "sha256": "41a4edbc8b7a72e7f1b7ff24a453a837819ba4c8f6339ee946592548fb96b2ae",
+      "size_bytes": 1225039
+    },
+    "credit_risk_history.csv": {
+      "sha256": "73613eb789766cf38c8cbd799087eb84807acefe10472c04a140088433b6fb0f",
+      "size_bytes": 5636215
+    },
+    "customers.csv": {
+      "sha256": "4820b9b9bf84bd431048b39271f722a297424e533b4cf17678812ff0ec4be223",
+      "size_bytes": 4801630
+    },
+    "loans.csv": {
+      "sha256": "7e2b90448099a580b0e323fde4d920e7c86a64a4349680135a96b27bcacdc49c",
+      "size_bytes": 8664771
+    },
+    "monthly_business_kpis.csv": {
+      "sha256": "1cfeda333d80bfaed1abcc210babac5d34ca5fe84ce400687b253665f28d3606",
+      "size_bytes": 3756
+    },
+    "repayments.csv": {
+      "sha256": "80a934ff0fb808492715390952547f93e757dadcf2812c5bd31643920e2d6d25",
+      "size_bytes": 37322179
+    }
+  }
+}

@@ -1,0 +1,3 @@
+﻿loan_status,loans,exposure,observed_recovered,loans_with_collection,loans_without_collection,recovery_rate,lgd
+Defaulted,2989,33682000,6291095.82,2934,55,0.186779164538923,0.813220835461077
+Written Off,903,10244000,1755259.19,879,24,0.171345098594299,0.828654901405701

@@ -1,0 +1,49 @@
+{
+  "status": "PASS_EXACT",
+  "all_scientific_checks_passed": true,
+  "all_files_byte_identical": true,
+  "identical_files": 86,
+  "total_files": 86,
+  "stage_summary": [
+    {
+      "stage": "outputs",
+      "matched_files": 9,
+      "total_files": 9
+    },
+    {
+      "stage": "outputs_step03",
+      "matched_files": 10,
+      "total_files": 10
+    },
+    {
+      "stage": "outputs_step04",
+      "matched_files": 7,
+      "total_files": 7
+    },
+    {
+      "stage": "outputs_step05",
+      "matched_files": 12,
+      "total_files": 12
+    },
+    {
+      "stage": "outputs_step06",
+      "matched_files": 16,
+      "total_files": 16
+    },
+    {
+      "stage": "outputs_step07",
+      "matched_files": 32,
+      "total_files": 32
+    }
+  ],
+  "candidate_count": 77017,
+  "scenario_count": 16,
+  "portfolio_count": 64,
+  "feasible_portfolios": 64,
+  "certified_gap_targets": 16,
+  "max_certified_gap_percent": 6.37838515171104e-05,
+  "scenario_baseline_masks_identical": 48,
+  "scenario_milp_masks_identical": 16,
+  "reference_profit_reproduced": 50271267.9157027,
+  "reference_selected_loans_reproduced": 38775
+}

@@ -1,0 +1,12 @@
+﻿table,key,missing_key,duplicate_key_after_first
+acquisition,acquisition_id,0,0
+acquisition,customer_id,0,0
+applications,application_id,0,0
+collections,collection_id,0,0
+credit_risk_history,risk_assessment_id,0,0
+credit_risk_history,loan_id,0,0
+customers,customer_id,0,0
+loans,loan_id,0,0
+loans,application_id,0,0
+monthly_business_kpis,month,0,0
+repayments,repayment_id,0,0

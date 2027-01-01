@@ -1,0 +1,5 @@
+﻿method,shared_with_milp,union_with_milp,jaccard_similarity_percent
+MILP,38775,38775,100
+Greedy Ratio,30220,40007,75.5367810633139
+Profit First,20725,40260,51.4778936910084
+Risk First,33509,51503,65.062229384696

@@ -1,0 +1,44 @@
+{
+  "configuration": {
+    "budget_multipliers": [
+      0.6,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "distinct_scenarios": 16,
+    "lgd_sensitivity_fixed_absolute_caps": true,
+    "lgd_stress_levels": [
+      0.6,
+      0.7,
+      0.9,
+      1.0
+    ],
+    "method_scenario_results": 64,
+    "methods": [
+      "MILP",
+      "Greedy Ratio",
+      "Profit First",
+      "Risk First"
+    ],
+    "parameter_sha256": "db4c6dc3d0e217906900fe78697a539bc631139ac83be5b9eb9391d0a0dd5dc6",
+    "reference_budget": 434129500.0,
+    "reference_lgd": 0.816820220142968,
+    "reference_milp_summary_sha256": "83ac04e99dfddc3f136f92ddd7b69f4f5b125578f0ab083fde00c766f5cd974c",
+    "reference_risk": 14131485.8,
+    "requested_relative_gap": 1e-06,
+    "risk_multipliers": [
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "grid_greedy_improvement_max_percent": 24.164710371261737,
+  "grid_greedy_improvement_min_percent": 1.4726357375761607e-07,
+  "quality": {
+    "all_feasible": true,
+    "all_gap_targets_met": true,
+    "max_certified_gap_percent": 6.378385151711043e-05,
+    "milp_beats_all_baselines_in_every_scenario": true
+  }
+}

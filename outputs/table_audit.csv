@@ -1,0 +1,9 @@
+﻿table,rows,columns,exact_duplicate_rows,missing_cells,rows_with_missing_cells
+acquisition,40000,9,0,36445,34639
+applications,120250,18,0,82873,82460
+collections,17262,10,0,0,0
+credit_risk_history,77030,12,0,384,384
+customers,40000,16,0,0,0
+loans,77030,14,0,0,0
+monthly_business_kpis,24,19,0,2,2
+repayments,489438,11,0,0,0

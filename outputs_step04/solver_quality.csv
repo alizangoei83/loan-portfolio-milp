@@ -1,0 +1,2 @@
+﻿solver,solver_version,solver_status,raw_status,raw_message,requested_relative_gap,time_limit_seconds,objective_upper_bound,absolute_optimality_gap_bound,relative_optimality_gap_bound,relative_optimality_gap_percent,meets_requested_gap,branch_and_bound_nodes
+highs,SciPy 1.17.0 / HiGHS,optimal_within_solver_tolerance,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1e-06,120,50271298.8018843,30.8861815929413,6.14390344097402e-07,6.14390344097402e-05,True,1

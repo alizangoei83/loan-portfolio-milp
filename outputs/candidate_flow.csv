@@ -1,0 +1,9 @@
+﻿stage,removed,remaining
+all_applications,0,120250
+not_approved,43058,77192
+invalid_requested_amount,13,77179
+missing_loan,162,77017
+missing_risk,0,77017
+customer_id_mismatch,0,77017
+invalid_model_inputs,0,77017
+invalid_loan_or_risk_dates,0,77017

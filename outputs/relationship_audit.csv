@@ -1,0 +1,16 @@
+﻿left_table,left_key,right_table,right_key,unmatched_rows
+applications,customer_id,customers,customer_id,0
+loans,application_id,applications,application_id,0
+loans,customer_id,customers,customer_id,0
+credit_risk_history,loan_id,loans,loan_id,0
+credit_risk_history,customer_id,customers,customer_id,0
+loans,loan_id,credit_risk_history,loan_id,0
+acquisition,customer_id,customers,customer_id,0
+customers,customer_id,acquisition,customer_id,0
+collections,loan_id,loans,loan_id,0
+collections,customer_id,customers,customer_id,0
+repayments,loan_id,loans,loan_id,0
+repayments,customer_id,customers,customer_id,0
+credit_risk_history,loan_id + customer_id,loans,loan_id + customer_id,0
+collections,loan_id + customer_id,loans,loan_id + customer_id,0
+repayments,loan_id + customer_id,loans,loan_id + customer_id,0

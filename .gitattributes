@@ -1,0 +1,2 @@
+# Preserve original reference file bytes across platforms (including Windows).
+* -text

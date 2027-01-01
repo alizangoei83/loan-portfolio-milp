@@ -1,0 +1,15 @@
+﻿file_stem,description,source_csv
+01_profit_comparison,Expected net profit by method,outputs_step05/method_comparison.csv
+02_selected_loans,Selected loans by method,outputs_step05/method_comparison.csv
+03_ecl_comparison,Expected credit loss and common risk limit,outputs_step05/method_comparison.csv
+04_resource_utilization,Budget and ECL limit utilization,outputs_step05/method_comparison.csv
+05_profit_improvement,MILP relative gain over each baseline,outputs_step05/profit_improvement.csv
+06_budget_sensitivity,Profit by budget (ECL cap fixed),outputs_step06/budget_sensitivity.csv
+07_risk_sensitivity,Profit by ECL limit (budget fixed),outputs_step06/risk_sensitivity.csv
+08_lgd_sensitivity,Profit by LGD (both caps fixed),outputs_step06/lgd_sensitivity.csv
+09_profit_heatmap,MILP profit by budget and ECL limits,outputs_step06/profit_heatmap.csv
+10_greedy_gain_heatmap,MILP gain over Greedy Ratio,outputs_step06/greedy_gain_heatmap.csv
+11_selected_loans_sensitivity,Selected loans by budget and ECL limit,outputs_step06/budget_sensitivity.csv; outputs_step06/risk_sensitivity.csv
+12_risk_band_composition,Selected principal by credit risk band,outputs_step05/composition_by_risk_band.csv
+13_risk_return,Expected net profit versus ECL,outputs_step05/method_comparison.csv
+14_candidate_flow,Application filtering and candidate pool,outputs/candidate_flow.csv

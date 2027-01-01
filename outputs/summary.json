@@ -1,0 +1,40 @@
+{
+  "application_status_counts": {
+    "Approved": 77192,
+    "Rejected": 37978,
+    "Withdrawn": 5080
+  },
+  "candidate_count": 77017,
+  "candidate_customers_with_multiple_loans": 22794,
+  "candidate_flags": {
+    "flag_acquisition_after_application": 0,
+    "flag_acquisition_cost_missing_or_invalid": 0,
+    "flag_application_dti_missing": 383,
+    "flag_approved_gt_requested": 16616,
+    "flag_assessment_dti_missing": 383,
+    "flag_pd_before_application": 10966,
+    "flag_pd_same_day_as_disbursement": 25964,
+    "flag_policy_mismatch": 0,
+    "flag_risk_band_mismatch": 0,
+    "flag_term_mismatch": 0
+  },
+  "excluded_applications": 43233,
+  "max_annual_rate": 0.159,
+  "max_pd": 0.3182,
+  "max_term_months": 36,
+  "mean_pd": 0.06398928418401131,
+  "min_annual_rate": 0.06,
+  "min_pd": 0.005,
+  "min_term_months": 6,
+  "negative_requests_by_status": {
+    "Approved": 13,
+    "Rejected": 11,
+    "Withdrawn": 1
+  },
+  "raw_records": 861034,
+  "raw_tables": 8,
+  "source_sha256": "6516d09747e7628c71ee8fdd04df9fff295e982bd9f70cab844db7c0f572c936",
+  "strict_requested_cap": false,
+  "total_approved_amount": 868259000.0,
+  "unique_candidate_customers": 34100
+}
